@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡️ Can Dev ⚡️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.cdnfonts.com/css/fleftex-mono" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Mobile blocker -->
+  <div id="mobileBlocker" class="mobile-blocker">
+        <div class="mobile-blocker-content">
+            <p class="mobile-submessage">Just no!</p>
+        </div>
+    </div>
+
+  <div id="app">
+
+    <!-- Stats -->
+    <div id="stats">
+      <div class="health">
+        <img src="./Lightning.png" width="34" height="48" id="lightning-1" class="lightning" alt="Lightning" />
+        <img src="./Lightning.png" width="34" height="48" id="lightning-2" class="lightning" alt="Lightning"/>
+        <img src="./Lightning.png" width="34" height="48" id="lightning-3" class="lightning" alt="Lightning"/>
+      </div>
+      <div class="score">Score: <span id="score-value"></span></div>
+      <div class="timer">Time: <span id="timer-value"></span></div>
+    </div>
+
+    <!-- Game -->
+    <div id="playground">
+      <img src="./Background.png" width="1000" height="644" class="game-bg" alt="Background" />
+      <div class="game-layer">
+        <div id="programmer" class="sprite">
+          <img src="./Programmer-simple.png" alt="Programmer" width="160" height="282" />
+        </div>
+        <div id="falling-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
